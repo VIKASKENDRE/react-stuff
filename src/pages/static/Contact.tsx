@@ -1,0 +1,38 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+import Navigation from '../../components/Navigation';
+import '../../App.css';
+
+const Contact: React.FC = () => {
+  return (
+    <div className="festival-listing-page">
+      <Navigation />
+
+      <div className="page-container">
+        <motion.div
+          className="page-header"
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+        >
+          <h1>Contact Us</h1>
+          <p>Get in touch with our team for support, partnerships, or general inquiries</p>
+        </motion.div>
+
+        <motion.div
+          className="coming-soon-content"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
+        >
+          <div className="placeholder-message">
+            <h2>Contact Form Coming Soon</h2>
+            <p>We're building a comprehensive contact system with multiple channels and instant support options!</p>
+          </div>
+        </motion.div>
+      </div>
+    </div>
+  );
+};
+
+export default Contact;
